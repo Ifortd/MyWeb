@@ -1,0 +1,66 @@
+table, th, td {
+  border: 5vw solid black;
+  border-collapse: collapse;
+  padding: 0;
+  /*min-width: 30vw;*/
+  /*background-color: purple;*/
+  /*border-spacing: 70px;*/
+}
+
+.no-brdr {
+    border: 0;
+    background-color: white;
+}
+
+th, td {
+    width: 30vw;
+    max-width: 30vw;
+}
+
+.left-align {
+    text-align: right
+}
+
+.right-align {
+    text-align: left
+}
+
+
+.big_title {
+    text-align: center;
+    font-size: 600%;
+    text-align: right;
+}
+
+tr {
+    width: 40vw
+}
+
+p {
+    font-size: 120%;  
+}
+
+body {
+   margin: 0px;
+   background-color: black;
+   font-family: Arial, Helvetica, sans-serif;
+}
+
+.side {
+  backround-color: black
+}
+
+
+.center-table {
+    margin-top: 0px;
+    margin-bottom: 0px;
+    background-color: #ff10c0;
+    /* height: 100%; */
+    min-height: 130vh;
+}
+
+
+.center {
+  margin-left: auto;
+  margin-right: auto;
+}

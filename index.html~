@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="">
+  <head>
+    <link rel="stylesheet" href="style.css">
+    <meta  charset="utf-8">
+    <title>Ivan (Me)</title>
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <table class="center">
+	<tr>
+	  <th><p>HI IM IVANs</p></th>
+	  <th><img src="maxwell.jpg" alt="kitty)))"></th>
+	</tr>
+	<tr>
+	  <th/>
+	  <th>
+	    <p>Me is the one, who currently is doing some knowledge absorbtion at <strong>Aberystwyth uni</strong>.<br/> If you have real stupid evolutinary algorithm you should show me it :3, i love this bs. </p>
+	  </th>
+	</tr>
+      </table>
+    </main>
+    <footer></footer>
+  </body>
+</html>
+

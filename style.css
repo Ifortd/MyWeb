@@ -2,14 +2,18 @@ table, th, td {
   border: 5vw solid black;
   border-collapse: collapse;
   padding: 0;
-  /*min-width: 30vw;*/
+  /* min-width: 30vw; */
   /*background-color: purple;*/
   /*border-spacing: 70px;*/
 }
 
+body {
+    background-color: black;
+}
+
 .no-brdr {
     border: 0;
-    background-color: white;
+    background-color: black;
 }
 
 th, td {
@@ -32,17 +36,13 @@ th, td {
     text-align: right;
 }
 
-tr {
-    width: 40vw
-}
-
 p {
     font-size: 120%;  
 }
 
 body {
    margin: 0px;
-   background-color: black;
+   /*background-color: black;*/
    font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -50,15 +50,36 @@ body {
   backround-color: black
 }
 
+.about-me-text {
+    margin: 2vw;
+    padding: 2vw;
+    background-color: blue;
+}
 
 .center-table {
     margin-top: 0px;
     margin-bottom: 0px;
-    background-color: #ff10c0;
-    /* height: 100%; */
-    min-height: 130vh;
+    /*background-color: #ff10c0;*/
+    /*min-height: 130vh;*/
+    min-width: 78vw;
+    max-width: 78vw;
+ /*   width: 60vw; */
 }
 
+.table-header {
+   min-height: 150vh;
+   background-color: #ff10c0;
+}
+
+.center-info {
+    /* width: 60vw; */
+}
+
+.center-links-buttons {
+    background-color: #ff10c0;
+    pagging: 2vw;
+    margin: 2em;
+}
 
 .center {
   margin-left: auto;
